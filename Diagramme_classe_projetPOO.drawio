@@ -1,20 +1,17 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="89Sk7bYlgMnz5Y2xI6sw">
-    <mxGraphModel dx="1217" dy="733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1381" dy="2001" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="XbIZhJPm2TzHTCqFfbSg-15" parent="1" style="shape=module;align=left;spacingLeft=20;align=center;verticalAlign=top;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Helvetica, &amp;quot;VP Default&amp;quot;; font-weight: 700; background-color: rgb(248, 249, 250);&quot;&gt;Capteur&lt;/span&gt;" vertex="1">
-          <mxGeometry height="50" width="100" x="580" y="100" as="geometry" />
-        </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-1" parent="1" style="text;html=1;fontSize=20;align=left;verticalAlign=middle;" value="&lt;b&gt;Jeu de la vie – Diagramme de classes&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="600" x="40" as="geometry" />
+          <mxGeometry height="30" width="600" x="40" y="-10" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Jeu&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- grille : Grille&lt;br/&gt;- regle : const RegleEvolution&amp;amp;&lt;br/&gt;- interface : Interface&amp;amp;&lt;br/&gt;- iteration : int&lt;br/&gt;- maxIterations : int&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Jeu(g : Grille, r : const RegleEvolution&amp;amp;, i : Interface&amp;amp;, maxIter : int)&lt;br/&gt;+ lancer() : void&lt;br/&gt;+ avancer() : bool&lt;br/&gt;+ getGrille() : const Grille&amp;amp;&lt;br/&gt;+ getIteration() : int&lt;/p&gt;" vertex="1">
-          <mxGeometry height="239" width="430" x="560" y="50" as="geometry" />
+          <mxGeometry height="239" width="430" x="690" y="50" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;GestionnaireFichier&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;&amp;nbsp;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ chargerGrille(chemin : string) : Grille&lt;/p&gt;" vertex="1">
-          <mxGeometry height="86" width="340" x="1120" y="50" as="geometry" />
+          <mxGeometry height="86" width="340" x="190" y="170" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Grille&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- lignes : int&lt;br/&gt;- colonnes : int&lt;br/&gt;- cellules : matrice de Cellule&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Grille(lignes : int, colonnes : int)&lt;br/&gt;+ getLignes() : int&lt;br/&gt;+ getColonnes() : int&lt;br/&gt;+ compterVoisines(l : int, c : int) : int&lt;br/&gt;+ estVivante(l : int, c : int) : bool&lt;br/&gt;+ definirCellule(l : int, c : int, vivant : bool) : void&lt;br/&gt;+ estIdentique(autre : const Grille&amp;amp;) : bool&lt;/p&gt;" vertex="1">
           <mxGeometry height="239" width="370" x="40" y="420" as="geometry" />
@@ -73,16 +70,16 @@
         <mxCell id="Hg5hJJmmjHtge46gmcl3-22" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Lecture de fichier" vertex="1">
           <mxGeometry height="24" width="240" x="1273" y="1421" as="geometry" />
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-23" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.15;exitY=1;entryX=0.5;entryY=0;" target="Hg5hJJmmjHtge46gmcl3-4" value="">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-23" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.15;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Hg5hJJmmjHtge46gmcl3-4" value="">
+          <mxGeometry relative="1" x="-0.0009" as="geometry">
             <Array as="points">
-              <mxPoint x="625" y="370" />
+              <mxPoint x="624.5" y="370" />
               <mxPoint x="225" y="370" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-24" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-23" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.85" as="geometry">
+          <mxGeometry relative="1" x="0.8511" as="geometry">
             <mxPoint y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
@@ -112,8 +109,14 @@
             <mxPoint x="40" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-31" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="Hg5hJJmmjHtge46gmcl3-3" value="utilise">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-31" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Hg5hJJmmjHtge46gmcl3-3" value="utilise">
+          <mxGeometry relative="1" x="-0.0568" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="169.5" />
+              <mxPoint x="640" y="213" />
+            </Array>
+            <mxPoint x="610" y="220" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-32" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-4" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="Hg5hJJmmjHtge46gmcl3-5" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -151,13 +154,13 @@
         <mxCell id="Hg5hJJmmjHtge46gmcl3-41" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-13" style="endArrow=block;endFill=0;endSize=14;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=0;entryX=0.8;entryY=1;" target="Hg5hJJmmjHtge46gmcl3-11" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-42" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-3" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.08;" target="Hg5hJJmmjHtge46gmcl3-4" value="crée">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-42" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-3" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="Hg5hJJmmjHtge46gmcl3-4" value="crée">
+          <mxGeometry relative="1" x="0.7814" as="geometry">
             <Array as="points">
-              <mxPoint x="1290" y="380" />
-              <mxPoint x="440" y="380" />
-              <mxPoint x="440" y="439" />
+              <mxPoint x="150" y="213" />
             </Array>
+            <mxPoint x="150.0000000000001" y="224.6239999999999" as="sourcePoint" />
+            <mxPoint x="155.64" y="420" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
