@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="89Sk7bYlgMnz5Y2xI6sw">
-    <mxGraphModel dx="2323" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1111" dy="670" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -70,16 +70,20 @@
         <mxCell id="Hg5hJJmmjHtge46gmcl3-22" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Lecture de fichier" vertex="1">
           <mxGeometry height="24" width="240" x="1273" y="1421" as="geometry" />
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-23" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.15;exitY=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Hg5hJJmmjHtge46gmcl3-4" value="">
-          <mxGeometry relative="1" x="-0.0009" as="geometry">
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-23" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
             <Array as="points">
-              <mxPoint x="624.5" y="370" />
-              <mxPoint x="225" y="370" />
+              <mxPoint x="749.5" y="320" />
+              <mxPoint x="619.5" y="320" />
+              <mxPoint x="619.5" y="370" />
+              <mxPoint x="220" y="370" />
             </Array>
+            <mxPoint x="749.5" y="290" as="sourcePoint" />
+            <mxPoint x="220" y="420" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-24" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-23" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.8511" as="geometry">
+          <mxGeometry relative="1" x="0.8501" as="geometry">
             <mxPoint y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
@@ -109,13 +113,13 @@
             <mxPoint x="40" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-31" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Hg5hJJmmjHtge46gmcl3-3" value="utilise">
-          <mxGeometry relative="1" x="-0.0568" as="geometry">
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-31" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;dashed=1;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=1;entryY=0.391;entryDx=0;entryDy=0;entryPerimeter=0;" target="Hg5hJJmmjHtge46gmcl3-3" value="utilise">
+          <mxGeometry relative="1" x="0.0027" as="geometry">
             <Array as="points">
               <mxPoint x="640" y="169.5" />
               <mxPoint x="640" y="213" />
             </Array>
-            <mxPoint x="610" y="220" as="targetPoint" />
+            <mxPoint x="560" y="213" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-32" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-4" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="Hg5hJJmmjHtge46gmcl3-5" value="">
