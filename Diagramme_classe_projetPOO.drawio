@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="89Sk7bYlgMnz5Y2xI6sw">
-    <mxGraphModel dx="1111" dy="670" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1231" dy="742" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -14,7 +14,7 @@
           <mxGeometry height="110" width="390" x="160" y="170" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Grille&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- lignes : int&lt;br/&gt;- colonnes : int&lt;br/&gt;- cellules : matrice de Cellule&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Grille(lignes : int, colonnes : int)&lt;br/&gt;+ getLignes() : int&lt;br/&gt;+ getColonnes() : int&lt;br/&gt;+ compterVoisines(l : int, c : int) : int&lt;br/&gt;+ estVivante(l : int, c : int) : bool&lt;br/&gt;+ definirCellule(l : int, c : int, vivant : bool) : void&lt;br/&gt;+ estIdentique(autre : const Grille&amp;amp;) : bool&lt;/p&gt;" vertex="1">
-          <mxGeometry height="239" width="370" x="40" y="420" as="geometry" />
+          <mxGeometry height="239" width="370" x="30" y="420" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Cellule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- etat : const EtatCellule* (partagé)&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ estVivante() : bool&lt;br/&gt;+ changerEtat(vivante : bool) : void&lt;/p&gt;" vertex="1">
           <mxGeometry height="103" width="370" x="110" y="746" as="geometry" />
