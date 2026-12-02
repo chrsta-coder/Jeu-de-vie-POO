@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="89Sk7bYlgMnz5Y2xI6sw">
-    <mxGraphModel dx="2002" dy="978" grid="1" gridSize="13" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1793" dy="1081" grid="1" gridSize="13" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -16,7 +16,7 @@
         <mxCell id="Hg5hJJmmjHtge46gmcl3-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Grille&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- lignes : int&lt;br&gt;- colonnes : int&lt;br&gt;- cellules : matrice de Cellule&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Grille(lignes : int, colonnes : int)&lt;br&gt;+ getLignes() : int&lt;br&gt;+ getColonnes() : int&lt;br&gt;+ compterVoisines(l : int, c : int) : int&lt;br&gt;+ tryestVivante(l : int, c : int) : bool&lt;br&gt;+ modifieCellule(l : int, c : int, vivant : bool) : void&lt;br&gt;+ estIdentique(autre : const Grille&amp;amp;) : bool&lt;/p&gt;" vertex="1">
           <mxGeometry height="239" width="370" x="30" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Cellule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- etat : const EtatCellule* (partagé)&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ estVivante() : bool&lt;br/&gt;+ changerEtat(vivante : bool) : void&lt;/p&gt;" vertex="1">
+        <mxCell id="Hg5hJJmmjHtge46gmcl3-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Cellule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- etat : const EtatCellule*&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ estVivante() : bool&lt;br&gt;+ changerEtat(vivante : bool) : void&lt;/p&gt;" vertex="1">
           <mxGeometry height="103" width="370" x="110" y="746" as="geometry" />
         </mxCell>
         <mxCell id="uHXuSCjOQPVHm3IcGLt0-6" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=diamondThin;endFill=1;" target="Hg5hJJmmjHtge46gmcl3-5">
@@ -85,18 +85,8 @@
             <mxPoint x="220" y="420" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-24" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-23" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.8501" as="geometry">
-            <mxPoint y="-10" as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-25" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.35;exitY=1;entryX=0.5;entryY=0;" target="Hg5hJJmmjHtge46gmcl3-9" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-26" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-25" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint y="-10" as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-27" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-25" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="utilise" vertex="1">
           <mxGeometry relative="1" x="-0.2" as="geometry">
@@ -105,11 +95,6 @@
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-28" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="endArrow=open;endFill=0;endSize=10;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" target="Hg5hJJmmjHtge46gmcl3-11" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="Hg5hJJmmjHtge46gmcl3-29" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-28" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.85" as="geometry">
-            <mxPoint y="-10" as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-30" connectable="0" parent="Hg5hJJmmjHtge46gmcl3-28" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;fontSize=11;" value="affiche via" vertex="1">
           <mxGeometry relative="1" x="-0.2" as="geometry">
@@ -159,9 +144,6 @@
         </mxCell>
         <mxCell id="uHXuSCjOQPVHm3IcGLt0-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="etat" vertex="1">
           <mxGeometry height="18" width="39" x="299" y="871" as="geometry" />
-        </mxCell>
-        <mxCell id="uHXuSCjOQPVHm3IcGLt0-7" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="1" vertex="1">
-          <mxGeometry height="25.5" width="39" x="286" y="911" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
