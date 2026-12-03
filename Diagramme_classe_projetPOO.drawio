@@ -7,15 +7,6 @@
         <mxCell id="Hg5hJJmmjHtge46gmcl3-1" parent="1" style="text;html=1;fontSize=20;align=left;verticalAlign=middle;" value="&lt;b&gt;Jeu de la vie – Diagramme de classes&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="600" x="40" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="ZaF-8vZBLFtjS-hMrzZg-10" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;" target="Hg5hJJmmjHtge46gmcl3-4">
-          <mxGeometry relative="1" x="-0.0589" as="geometry">
-            <Array as="points">
-              <mxPoint x="728" y="229.3" />
-              <mxPoint x="728" y="325" />
-              <mxPoint x="351" y="325" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Jeu&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- grille : Grille&lt;br&gt;- regle : const RegleEvolution&amp;amp;&lt;br&gt;- interface : Interface&amp;amp;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- gestionnaire : GestionnaireFichier&amp;amp;&lt;br&gt;- iteration : int&lt;br&gt;- maxIterations : int&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Jeu(g : Grille, r : const RegleEvolution&amp;amp;, i : Interface&amp;amp;, gf GestionnaireFichier&amp;amp;, maxIter : int)&lt;br&gt;+ lancer() : void&lt;br&gt;+ avancer() : bool&lt;br&gt;+ getGrille() : const Grille&amp;amp;&lt;br&gt;+ getIteration() : int&lt;/p&gt;" vertex="1">
           <mxGeometry height="239" width="519" x="780" y="50" as="geometry" />
         </mxCell>
@@ -24,9 +15,6 @@
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Grille&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- lignes : int&lt;br&gt;- colonnes : int&lt;br&gt;- cellules : matrice de Cellule&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Grille(lignes : int, colonnes : int)&lt;br&gt;+ getLignes() : int&lt;br&gt;+ getColonnes() : int&lt;br&gt;+ compterVoisines(l : int, c : int) : int&lt;br&gt;+ estVivante(l : int, c : int) : bool&lt;br&gt;+ modifieCellule(l : int, c : int, vivant : bool) : void&lt;br&gt;+ estIdentique(autre : const Grille&amp;amp;) : bool&lt;/p&gt;" vertex="1">
           <mxGeometry height="239" width="370" x="110" y="423" as="geometry" />
-        </mxCell>
-        <mxCell id="ZaF-8vZBLFtjS-hMrzZg-4" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="Hg5hJJmmjHtge46gmcl3-6">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Hg5hJJmmjHtge46gmcl3-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Cellule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;- etat : const EtatCellule*&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ Cellule(&lt;span style=&quot;background-color: transparent;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;etat : const EtatCellule*)&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:6px;&quot;&gt;+ estVivante() : bool&lt;br&gt;+ changerEtat(vivante : bool) : void&lt;/p&gt;" vertex="1">
           <mxGeometry height="103" width="370" x="190" y="771" as="geometry" />
@@ -137,6 +125,18 @@
         </mxCell>
         <mxCell id="YuNhP8yzn6dGVlFrZc9x-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=6;" value="↑ / ↓ : ajusterVitesse(−50 / +50)&lt;br/&gt;delaiMs borné entre 10 et 2000 ms&lt;br/&gt;afficher() attend delaiMs avant l&#39;itération suivante" vertex="1">
           <mxGeometry height="62" width="440" x="1326" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="ZaF-8vZBLFtjS-hMrzZg-10" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;" target="Hg5hJJmmjHtge46gmcl3-4">
+          <mxGeometry relative="1" x="-0.0589" as="geometry">
+            <Array as="points">
+              <mxPoint x="728" y="229.3" />
+              <mxPoint x="728" y="325" />
+              <mxPoint x="351" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZaF-8vZBLFtjS-hMrzZg-4" edge="1" parent="1" source="Hg5hJJmmjHtge46gmcl3-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=open;endFill=0;" target="Hg5hJJmmjHtge46gmcl3-6">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ZaF-8vZBLFtjS-hMrzZg-2" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;labelBackgroundColor=none;" value="1" vertex="1">
           <mxGeometry x="375" y="377" as="geometry">
