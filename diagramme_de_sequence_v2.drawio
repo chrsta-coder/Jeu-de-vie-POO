@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Claude">
   <diagram id="qpage" name="Diagramme de séquence">
-    <mxGraphModel dx="1928" dy="1064" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="291" dy="227" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -118,7 +118,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-114" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" target="Nt111AaGB-eYQYcFymmS-97" value="«create» Grille(lignes, colonnes)">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0745" y="8" as="geometry">
+            <mxPoint as="offset" />
             <mxPoint x="521.0004083393898" y="347.99808275799427" as="sourcePoint" />
             <mxPoint x="592.0004083393898" y="347.99808275799427" as="targetPoint" />
           </mxGeometry>
@@ -145,7 +146,7 @@
             <mxPoint x="723.0004083393898" y="438.99808275799427" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Nt111AaGB-eYQYcFymmS-118" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" target="Nt111AaGB-eYQYcFymmS-99" value="instance()">
+        <mxCell id="Nt111AaGB-eYQYcFymmS-118" edge="1" parent="1" source="Nt111AaGB-eYQYcFymmS-98" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;exitX=0.532;exitY=0.219;exitDx=0;exitDy=0;exitPerimeter=0;" target="Nt111AaGB-eYQYcFymmS-99" value="instance()">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="781.0004083393898" y="463.99808275799427" as="sourcePoint" />
             <mxPoint x="852.0004083393898" y="463.99808275799427" as="targetPoint" />
@@ -453,7 +454,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-169" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="fichier trouvé ?" vertex="1">
-          <mxGeometry height="16" width="230" x="294.00040833938976" y="191.99808275799427" as="geometry" />
+          <mxGeometry height="16" width="66" x="294" y="192" as="geometry" />
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-170" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="valider le format du fichier" vertex="1">
           <mxGeometry height="16" width="126" x="554" y="300" as="geometry" />
