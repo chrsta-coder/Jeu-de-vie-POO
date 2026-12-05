@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Claude">
   <diagram id="qpage" name="Diagramme de séquence">
-    <mxGraphModel dx="294" dy="162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="1928" dy="1064" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -48,6 +48,9 @@
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-182" parent="Nt111AaGB-eYQYcFymmS-101" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="30" width="10" x="32" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="Nt111AaGB-eYQYcFymmS-184" parent="Nt111AaGB-eYQYcFymmS-101" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="32" y="860" as="geometry" />
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-102" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;fillColor=#ffffff;strokeColor=#666666;" value="" vertex="1">
           <mxGeometry height="463" width="8" x="513.0004083393898" y="272.99808275799427" as="geometry" />
@@ -136,7 +139,7 @@
             <mxPoint x="648.5004079999999" y="418" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Nt111AaGB-eYQYcFymmS-117" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" target="Nt111AaGB-eYQYcFymmS-98" value="changerEtat(vivante)">
+        <mxCell id="Nt111AaGB-eYQYcFymmS-117" edge="1" parent="1" source="Nt111AaGB-eYQYcFymmS-97" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;exitX=0.514;exitY=0.205;exitDx=0;exitDy=0;exitPerimeter=0;" target="Nt111AaGB-eYQYcFymmS-98" value="changerEtat(vivante)">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="653.0004083393898" y="438.99808275799427" as="sourcePoint" />
             <mxPoint x="723.0004083393898" y="438.99808275799427" as="targetPoint" />
@@ -250,13 +253,13 @@
             <mxPoint x="332.00040833938976" y="904.9980827579943" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Nt111AaGB-eYQYcFymmS-136" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" target="Nt111AaGB-eYQYcFymmS-101" value="afficher(grille)">
+        <mxCell id="Nt111AaGB-eYQYcFymmS-136" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" target="Nt111AaGB-eYQYcFymmS-184" value="afficher(grille)">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="388.00040833938976" y="929.9980827579943" as="sourcePoint" />
             <mxPoint x="853.0004083393898" y="929.9980827579943" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Nt111AaGB-eYQYcFymmS-137" edge="1" parent="1" source="Nt111AaGB-eYQYcFymmS-101" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" value="">
+        <mxCell id="Nt111AaGB-eYQYcFymmS-137" edge="1" parent="1" source="Nt111AaGB-eYQYcFymmS-184" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="853.0004083393898" y="954.9980827579943" as="sourcePoint" />
             <mxPoint x="388.00040833938976" y="954.9980827579943" as="targetPoint" />
