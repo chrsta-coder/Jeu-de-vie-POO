@@ -1,7 +1,7 @@
-#include "InterfaceGraphique.hpp"
+#include "InterfaceGraphique.h"
 #include <algorithm>
 #include <optional>
-#include "Grille.hpp"
+#include "Grille.h"
 
 namespace jdv {
 

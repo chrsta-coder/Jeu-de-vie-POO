@@ -1,4 +1,4 @@
-#include "Jeu.hpp"
+#include "Jeu.h"
 #include <stdexcept>
 #include <utility>
 

@@ -1,9 +1,9 @@
-#include "InterfaceConsole.hpp"
+#include "InterfaceConsole.h"
 #include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <stdexcept>
-#include "Grille.hpp"
+#include "Grille.h"
 
 namespace fs = std::filesystem;
 

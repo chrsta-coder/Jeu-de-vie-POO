@@ -1,4 +1,4 @@
-#include "GestionnaireFichier.hpp"
+#include "GestionnaireFichier.h"
 #include <fstream>
 #include <stdexcept>
 

@@ -3,12 +3,12 @@
 #include <iostream>
 #include <string>
 
-#include "GestionnaireFichier.hpp"
-#include "InterfaceConsole.hpp"
-#include "Jeu.hpp"
-#include "RegleEvolution.hpp"
+#include "GestionnaireFichier.h"
+#include "InterfaceConsole.h"
+#include "Jeu.h"
+#include "RegleEvolution.h"
 #ifndef SANS_SFML
-#include "InterfaceGraphique.hpp"
+#include "InterfaceGraphique.h"
 #endif
 
 using namespace jdv;

@@ -1,6 +1,6 @@
 #pragma once
 #include <string>
-#include "Interface.hpp"
+#include "Interface.h"
 
 namespace jdv {
 

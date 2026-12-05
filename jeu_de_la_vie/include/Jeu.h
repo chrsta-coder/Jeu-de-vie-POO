@@ -1,7 +1,7 @@
 #pragma once
-#include "Grille.hpp"
-#include "Interface.hpp"
-#include "RegleEvolution.hpp"
+#include "Grille.h"
+#include "Interface.h"
+#include "RegleEvolution.h"
 
 namespace jdv {
 
