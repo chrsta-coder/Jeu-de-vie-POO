@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Claude">
   <diagram id="qpage" name="Diagramme de séquence">
-    <mxGraphModel dx="1217" dy="671" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="1622" dy="895" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -289,7 +289,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-133" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" value="«create» Jeu(grille, regle, ...)">
-          <mxGeometry relative="1" x="-0.0367" y="1" as="geometry">
+          <mxGeometry relative="1" x="0.2898" y="1" as="geometry">
             <mxPoint as="offset" />
             <mxPoint x="261.00040833938976" y="840.9980827579943" as="sourcePoint" />
             <mxPoint x="383.5004079999999" y="840.998083" as="targetPoint" />
@@ -457,8 +457,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Nt111AaGB-eYQYcFymmS-161" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;labelBackgroundColor=default;fontSize=11;" value="getLignes(), getColonnes()">
-          <mxGeometry relative="1" y="69" as="geometry">
-            <mxPoint x="-69" y="-11" as="offset" />
+          <mxGeometry relative="1" y="60" as="geometry">
+            <mxPoint x="-59" y="-15" as="offset" />
             <mxPoint x="648.500408" y="1645" as="sourcePoint" />
             <mxPoint x="648.500408" y="1645" as="targetPoint" />
           </mxGeometry>
@@ -572,7 +572,7 @@
           <mxGeometry height="30" width="10" x="643.5" y="1680" as="geometry" />
         </mxCell>
         <mxCell id="MCA0V5KSpZ14pqYAvO1Y-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 11px; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;estVivante(l, c) pour chaque cellule&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="527" y="1660" as="geometry" />
+          <mxGeometry height="30" width="60" x="530" y="1660" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
