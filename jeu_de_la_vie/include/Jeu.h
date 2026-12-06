@@ -6,6 +6,13 @@
 namespace jdv {
 
 class Jeu {
+private:
+    Grille grille;                  // composition : Jeu possède sa grille
+    const RegleEvolution& regle;    // association : règle fournie de l'extérieur
+    Interface& interface;           // association : affichage fourni de l'extérieur
+    int iteration;
+    int maxIterations;
+
 public:
     Jeu(Grille g, const RegleEvolution& r, Interface& i, int maxIter);
 
@@ -15,12 +22,7 @@ public:
     const Grille& getGrille() const { return grille; }
     int getIteration() const { return iteration; }
 
-private:
-    Grille grille;                  // composition : Jeu possède sa grille
-    const RegleEvolution& regle;    // association : règle fournie de l'extérieur
-    Interface& interface;           // association : affichage fourni de l'extérieur
-    int iteration;
-    int maxIterations;
+
 };
 
 } // namespace jdv
